@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Table Top</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: #09090B;
+      color: #E4E4E7;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    h1 { color: #FBBF24; font-size: 32px; margin: 0 0 8px; }
+    .meta { color: #A1A1AA; font-size: 15px; margin-bottom: 36px; }
+    .links {
+      display: grid;
+      gap: 16px;
+    }
+    .card {
+      display: block;
+      background: #18181B;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 20px 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card:hover {
+      border-color: rgba(251,191,36,0.5);
+      transform: translateY(-1px);
+    }
+    .card-title {
+      color: #FBBF24;
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .card-desc {
+      color: #D4D4D8;
+      font-size: 14px;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Table Top</h1>
+    <div class="meta">聚会纸牌游戏合集（小姐牌 · 国王杯） / Party Card Games Collection</div>
+
+    <div class="links">
+      <a class="card" href="./support.html">
+        <div class="card-title">技术支持 / Support</div>
+        <p class="card-desc">查看常见问题、游戏规则说明及联系方式。</p>
+      </a>
+      <a class="card" href="./privacy-policy.html">
+        <div class="card-title">隐私政策 / Privacy Policy</div>
+        <p class="card-desc">了解 Table Top 的离线运行机制与隐私保护承诺。</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
